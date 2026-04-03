@@ -16,6 +16,7 @@
     "jsonwebtoken": "^9.0.2",
     "mailparser": "^3.7.2",
     "nodemailer": "^6.10.0",
+    "puppeteer-core": "^24.40.0",
     "uuid": "^11.0.5"
   }
 }
