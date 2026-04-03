@@ -1,0 +1,18 @@
+{
+  "name": "teamflow",
+  "version": "1.0.0",
+  "description": "Innovative Trello alternative with email integration for small teams",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "cd server && node index.js",
+    "dev:client": "cd client && npx vite --host",
+    "build": "cd client && npx vite build",
+    "start": "cd server && NODE_ENV=production node index.js",
+    "setup": "cd server && node index.js && cd ../client && npx vite build",
+    "install:all": "npm install && cd client && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
